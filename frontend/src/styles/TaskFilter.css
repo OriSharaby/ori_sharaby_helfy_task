@@ -1,0 +1,29 @@
+.task-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.task-filter button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.task-filter button.active:hover:not(:disabled) {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .task-filter {
+    gap: 8px;
+  }
+
+  .task-filter button {
+    flex: 1 1 calc(50% - 8px);
+    min-height: 40px;
+  }
+}
