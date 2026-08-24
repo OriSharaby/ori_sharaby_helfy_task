@@ -94,6 +94,5 @@ Toggles task completion. Success: `200`. Errors: `400` / `404`.
 ## Time Spent
 
 - Backend: ~1 hour
-- Frontend CRUD / filtering: ~2 hours
-- Carousel: ~30 minutes
+- Frontend: ~2.5 hours
 - Styling / testing / final fixes: ~30 minutes
